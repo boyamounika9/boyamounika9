@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 Final-year Computer Science Engineering student passionate about Full Stack Web Development and Software Engineering.<br>💻 Skilled in Python, Django, HTML, CSS, JavaScript, MySQL, Tailwind CSS, Git, and GitHub.<br>🚀 Worked as a Frontend Intern & Tester at Bodha Software Technologies Pvt. Ltd.<br>🌱 Currently learning React, REST APIs, and scalable backend development.<br>🤝 Interested in building real-world web applications and collaborating on open-source projects.<br>🧠 Built projects like AI-based Agri Response platform and LearnHub learning platform using Django.<br>⚡ Love turning ideas into practical and user-friendly applications.
+🎓  passionate about Full Stack Web Development and Software Engineering.<br>💻 Skilled in Python, Django, HTML, CSS, JavaScript, MySQL, Oracle SQL, Bootstrap, Tailwind CSS, Git, and GitHub.<br>🚀 Worked as a Frontend Intern & Tester at Bodha Software Technologies Pvt. Ltd.<br>🌱 Currently learning React, REST APIs, and scalable backend development.<br>🤝 Interested in building real-world web applications and collaborating on open-source projects.<br>🧠 Built projects like AI-based Agri Response platform and LearnHub learning platform using Django.<br>⚡ Love turning ideas into practical and user-friendly applications.
 
 
 ## 🌐 Socials:
