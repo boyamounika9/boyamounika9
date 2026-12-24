@@ -1,85 +1,28 @@
-<!-- Animated Typing Header -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=600&lines=Hi%2C+I'm+Boya+Mounika+%F0%9F%91%8B;Full-Stack+Web+Developer;Python+%7C+Django+%7C+React+%7C+TypeScript;Turning+Ideas+Into+Scalable+Web+Apps" alt="Typing SVG" />
-</div>
+# 💫 About Me:
+🎓  passionate about Full Stack Web Development and Software Engineering.<br>💻 Skilled in Python, Django, HTML, CSS, JavaScript, MySQL, Oracle SQL, Bootstrap, Tailwind CSS, Git, and GitHub.<br>🚀 Worked as a Frontend Intern & Tester at Bodha Software Technologies Pvt. Ltd.<br>🌱 Currently learning React, REST APIs, and scalable backend development.<br>🤝 Interested in building real-world web applications and collaborating on open-source projects.<br>🧠 Built projects like AI-based Agri Response platform and LearnHub learning platform using Django.<br>⚡ Love turning ideas into practical and user-friendly applications.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/boya-mounika-21964b26a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:189mounika.b@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=boyamounika9&style=flat-square&color=38bdf8&label=Profile+Views" alt="Profile Views" />
-</p>
 
----
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/boya-mounika-21964b26a/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:189mounika.b@gmail.com) 
 
-### About Me
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=boyamounika9&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=boyamounika9&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=boyamounika9&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-I'm a **Full-Stack Web Developer** and **UI/UX enthusiast** who loves building practical, user-friendly applications from concept to deployment.
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=boyamounika9&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-- **Experience:** Frontend Intern & Tester @ **Bodha Software Technologies Pvt. Ltd.**
-- **Currently Exploring:** React, REST APIs, TypeScript, and scalable backend architecture
-- **Collaboration:** Open to real-world web projects and open-source contributions
-- **Fun Approach:** Clean UI, structured planning, and shipping code that actually solves problems
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=boyamounika9&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=boyamounika9&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### Tech Stack
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="120"><b>Languages</b></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=py,js,ts,c,html,css" alt="Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Frameworks</b></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=django,react,tailwind,bootstrap" alt="Frameworks" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Databases</b></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase" alt="Databases" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Tools & Design</b></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,netlify" alt="Tools" />
-      </td>
-    </tr>
-  </table>
-</div>
 
----
 
-### Featured Projects
-
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **AI-Based Agri Response Platform** | Smart platform designed to assist farmers with AI-driven insights and responsive web workflows. | `Python` `Django` `Web` |
-| **LearnHub** | Structured learning platform built with Django for streamlined course delivery and navigation. | `Django` `HTML/CSS` `SQL` |
-| **Video Hosting Platform** | Web-based media hosting interface focused on clean playback and layout design. | `HTML` `CSS` `JS` |
-| **Portfolio App** | Personal developer showcase highlighting projects, skills, and interactive UI components. | `HTML` `Tailwind` |
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=boyamounika9&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=boyamounika9&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-</div>
-
----
-
-<p align="center">
-  <sub><i>"Code with clarity, design with empathy."</i> ✨</sub>
-</p>
+this is my old github profile but i need to update and chage this to latest and unique from others
